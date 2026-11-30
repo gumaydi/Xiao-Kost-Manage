@@ -1,0 +1,34 @@
+# Android & Gradle
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.iml
+.gradle/
+.kotlin/
+build/
+*/build/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Signing & Secrets
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# Local backups & exported user data
+*.kbbak
+*.csv
+*.db
+*.db-wal
+*.db-shm
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+-keep class id.xiaosystems.kostmanage.data.backup.** { *; }
+-keep class id.xiaosystems.kostmanage.data.local.entity.** { *; }
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
