@@ -6,6 +6,14 @@ Aplikasi Android manajemen operasional kost yang berjalan lokal tanpa server, di
 
 Unduh APK rilis terbaru (Android 8.0 Oreo / API 26+) melalui halaman [GitHub Releases](https://github.com/gumaydi/Xiao-Kost-Manage/releases/latest).
 
+## Tampilan Aplikasi
+
+| Splash Screen | Beranda | Kamar & Filter |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/01-splash.png" alt="Splash Screen Xiao Kost Manage" width="220" /> | <img src="docs/screenshots/02-beranda.png" alt="Beranda Xiao Kost Manage" width="220" /> | <img src="docs/screenshots/03-kamar.png" alt="Daftar Kamar & Filter" width="220" /> |
+| **Catat Pembayaran** | **Kuitansi & PDF** | **Tentang & Kredit** |
+| <img src="docs/screenshots/04-pembayaran.png" alt="Catat Pembayaran" width="220" /> | <img src="docs/screenshots/05-kuitansi.png" alt="Kuitansi Pembayaran & PDF" width="220" /> | <img src="docs/screenshots/06-kredit.png" alt="Halaman Tentang & Kredit" width="220" /> |
+
 ## Fitur Utama
 
 - **Identitas Properti & Pengaturan PDF**: Nama kost, pemilik/pengelola, nomor telepon, alamat, rekening transfer, dan catatan kaki otomatis pada dokumen tagihan & nota PDF.
